@@ -1,0 +1,33 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POYRAZ OS</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="wall"></div>
+<div class="scan" id="scan"></div>
+<div id="cur"><div class="ring"></div><div class="dot"></div><div class="cross"></div><svg class="arrow" viewBox="0 0 24 24"><path d="M3 2 L3 20 L8 15 L11 22 L14 21 L11 14 L18 14 Z" fill="var(--acc)" stroke="#06100d" stroke-width="1"/></svg></div>
+<div id="top">
+ <div class="l"><span class="dot"></span><b class="mono" style="font-size:13px">POYRAZ&nbsp;OS</b>
+  <span class="mn" data-m="projeler">Ne Yapıyorum</span><span class="mn" data-m="hakkinda">Hakkında</span><span class="mn" data-m="terminal">Terminal</span><span class="mn" data-m="help">Yardım</span></div>
+ <div class="r"><span class="tg" id="sndbtn">♪ ON</span><span class="tg" id="scanbtn">SCANLINE: ON</span><span class="mono"><b id="clk">--:--</b></span></div>
+</div>
+<div id="desk">
+ <div class="icons" id="icons"></div>
+ <div id="widgets">
+  <div class="widget wclock" data-w><div class="wl">Saat · İstanbul</div><div class="t" id="wt">--:--</div><div class="d" id="wd">—</div></div>
+  <div class="widget wstat" data-w><div class="wl">Durum</div><div class="s"><span class="pulse"></span><span>Müsait — yeni projelere açık</span></div></div>
+  <div class="widget wsys" data-w><div class="wl">Sistem</div>
+   <div class="b"><div class="bh"><span>CPU</span><span id="cpuv">32%</span></div><div class="bt"><div class="bf" id="cpub"></div></div></div>
+   <div class="b"><div class="bh"><span>MEM</span><span id="memv">48%</span></div><div class="bt"><div class="bf" id="memb"></div></div></div>
+   <div class="b"><div class="bh"><span>NET</span><span id="netv">12%</span></div><div class="bt"><div class="bf" id="netb"></div></div></div>
+  </div>
+ </div>
+ <div class="hint mono">çift tıkla · sürükle/boyutlandır · <b style="color:var(--acc)">sağ tık</b> menü · Terminal'de <b style="color:var(--acc)">help</b></div>
+</div>
+<div id="dock"></div>
+<div id="startbtn">≡ Başlat</div>
+<div id="toasts"></div>
+<div id="login"><div class="av">P</div><h2>Poyraz</h2><div class="r">creative developer · root</div><button class="go" id="loginbtn">Giriş yap →</button><div class="hint">tıkla veya Enter</div></div>
+<div id="boot" class="mono"><div id="bootlog"></div><div class="bar"><i id="bootbar"></i></div></div>
+
+<script src="js/os.js"></script></body></html>
